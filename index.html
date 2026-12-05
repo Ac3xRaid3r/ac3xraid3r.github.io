@@ -386,21 +386,85 @@
         <article class="entry" data-tags="reflections" aria-expanded="false">
           <button class="head" aria-expanded="false">
             <div>
-              <div class="meta"><span>2026.02.14</span><span class="stat">reflection</span><span>~6 min</span></div>
-              <h3>Why I'm walking away from the blue team (sort of)</h3>
-              <p class="excerpt">Six years of chasing vulnerabilities taught me exactly what I wanted to do next: cause them, on purpose, with permission. Here's the honest reason I'm crossing over.</p>
-              <div class="tags"><span class="tag">reflections</span><span class="tag">career</span></div>
+              <div class="meta"><span>2026.12.04</span><span class="stat">reflection</span><span>~2 min</span></div>
+              <h3>Next up: starting the CRTO</h3>
+              <p class="excerpt">Grabbed the CRTO course on Black Friday. CPTS is done, so the next cert journey starts now.</p>
+              <div class="tags"><span class="tag">reflections</span><span class="tag">certs</span><span class="tag">red-team</span></div>
             </div>
             <span class="toggle" aria-hidden="true">+</span>
           </button>
           <div class="detail"><div class="detail-inner">
-            <p>Vulnerability management is a strange job. You spend all day looking at the ways things break, but you never actually get to break them. After a while, staring at a CVSS score stops answering the only question I really cared about: <em>could I actually pull this off?</em></p>
-            <p>The crossover wasn't a clean break. I still think like a defender — that's the advantage. I know what a remediation ticket looks like on the other end, which means I know what findings actually get fixed versus what gets risk-accepted and forgotten. That perspective is the thing I'm bringing with me into offense.</p>
-            <div class="callout"><p><span class="lbl">note-to-self</span>The goal was never "become a hacker." It was to close the loop — to understand the full lifecycle of a weakness from discovery to exploitation to fix.</p></div>
+            <p>I just picked up the CRTO (Certified Red Team Operator) course during the Black Friday sale. With the PJPT and CPTS behind me, this is the start of my next cert journey.</p>
+            <p>CPTS taught me how to find and exploit weaknesses across a network. CRTO is the next step: operating like a red team, with a C2 framework, and thinking about how my activity looks to the defenders on the other side.</p>
+            <div class="callout"><p><span class="lbl">new-objective</span>Same rule as before: log the struggles here as they happen, not just the wins.</p></div>
           </div></div>
         </article>
 
         <!-- ENTRY 2 -->
+        <article class="entry" data-tags="reflections" aria-expanded="false">
+          <button class="head" aria-expanded="false">
+            <div>
+              <div class="meta"><span>2026.10.24</span><span class="stat">milestone</span><span>~3 min</span></div>
+              <h3>Passed the HTB CPTS</h3>
+              <p class="excerpt">Months of labs, notes, and late nights paid off. I passed the Hack The Box Certified Penetration Testing Specialist exam on my first attempt.</p>
+              <div class="tags"><span class="tag">reflections</span><span class="tag">certs</span><span class="tag">cpts</span></div>
+            </div>
+            <span class="toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="detail"><div class="detail-inner">
+            <p>It's official: I passed the Hack The Box CPTS (Certified Penetration Testing Specialist) exam on my first attempt.</p>
+            <p>The exam isn't a timed sprint. It's a multi-day engagement against a full network, followed by a professional, commercial-grade report. Everything this log has covered showed up in some form: enumeration discipline, pivoting, Active Directory attack paths, and the patience to stay stuck long enough to get unstuck. The report was its own challenge. Getting a shell is one thing; writing it up so a client knows exactly what to fix is another, and that's where my vulnerability management background paid off.</p>
+            <p>I wrote up my full exam review on Medium: <a href="https://medium.com/@claycorey919/htb-certified-penetration-testing-specialist-cpts-review-242c0c4524d9" target="_blank" rel="noopener" style="color:var(--signal)">HTB Certified Penetration Testing Specialist (CPTS) Review &rsaquo;</a></p>
+            <div class="callout"><p><span class="lbl">milestone</span>The loop I set out to close is closing: from tracking findings on the blue side to finding them, exploiting them, and reporting them myself.</p></div>
+          </div></div>
+        </article>
+
+        <!-- ENTRY 3 -->
+        <article class="entry" data-tags="active-directory reflections" aria-expanded="false">
+          <button class="head" aria-expanded="false">
+            <div>
+              <div class="meta"><span>2026.07.22</span><span class="stat">lab-log</span><span>~8 min</span></div>
+              <h3>Cross-forest and the day the lab humbled me</h3>
+              <p class="excerpt">Multi-domain AD was manageable. Then a trust boundary appeared and my whole mental model needed a rebuild. Notes from getting stuck — and unstuck.</p>
+              <div class="tags"><span class="tag">active-directory</span><span class="tag">kerberos</span><span class="tag">reflections</span></div>
+            </div>
+            <span class="toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="detail"><div class="detail-inner">
+            <p>I'd gotten comfortable inside a single forest. DCSync here, Kerberoast there, Golden Ticket to lock in access. Then a pro lab threw a forest trust at me and I spent an embarrassing number of hours confused about why my tickets weren't working across the boundary.</p>
+            <p>The unlock was accepting that a trust is a directional relationship, not a door that swings both ways. Once I mapped which direction the trust flowed and what SID history could carry across it, the cross-forest chain stopped being magic and started being mechanical.</p>
+            <div class="callout"><p><span class="lbl">stuck-then-unstuck</span>Getting stuck for hours and then having it click is the actual curriculum. The write-up is easy; the confusion beforehand is where the skill got built.</p></div>
+          </div></div>
+        </article>
+
+        <!-- ENTRY 4 -->
+        <article class="entry" data-tags="active-directory tooling" aria-expanded="false">
+          <button class="head" aria-expanded="false">
+            <div>
+              <div class="meta"><span>2026.05.09</span><span class="stat">write-up</span><span>~12 min</span></div>
+              <h3>Reading the graph: BloodHound to BloodyAD attack paths</h3>
+              <p class="excerpt">Finding the path is half the job. Turning a BloodHound edge into an actual privilege escalation with BloodyAD is where the real learning lives.</p>
+              <div class="tags"><span class="tag">active-directory</span><span class="tag">bloodhound</span><span class="tag">bloodyad</span></div>
+            </div>
+            <span class="toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="detail"><div class="detail-inner">
+            <p>BloodHound shows you the map. It won't drive the car. Early on I'd find a beautiful shortest path to Domain Admin, screenshot it, and then stall — because I didn't know how to <em>walk</em> the edge in front of me.</p>
+            <p>The turning point was treating each edge type as a small, learnable recipe. <span style="font-family:var(--f-mono);font-size:14px;color:var(--signal)">ForceChangePassword</span>, <span style="font-family:var(--f-mono);font-size:14px;color:var(--signal)">GenericAll</span>, <span style="font-family:var(--f-mono);font-size:14px;color:var(--signal)">AllowedToDelegate</span> — each maps to a concrete BloodyAD command.</p>
+            <h4>Walking a ForceChangePassword edge</h4>
+            <div class="code"><pre><span class="c-cmt"># you control an object that can reset a target's password</span>
+<span class="c-prompt">$</span> bloodyAD --host DC01.corp.local -d corp.local \
+      -u operator -p 'Passw0rd!' \
+      set password TARGET_USER 'NewPass123!'
+<span class="c-out">[+] Password changed successfully</span>
+
+<span class="c-cmt"># then authenticate as the target and continue the chain</span>
+<span class="c-prompt">$</span> nxc smb DC01 -u TARGET_USER -p 'NewPass123!'</pre></div>
+            <p>The habit that stuck: for every edge in a path, write the one command that walks it in my own notes <em>before</em> touching the box. By the time I'm on target, the chain is already scripted in my head.</p>
+          </div></div>
+        </article>
+
+        <!-- ENTRY 5 -->
         <article class="entry" data-tags="pivoting tooling" aria-expanded="false">
           <button class="head" aria-expanded="false">
             <div>
@@ -431,85 +495,21 @@
           </div></div>
         </article>
 
-        <!-- ENTRY 3 -->
-        <article class="entry" data-tags="active-directory tooling" aria-expanded="false">
-          <button class="head" aria-expanded="false">
-            <div>
-              <div class="meta"><span>2026.05.09</span><span class="stat">write-up</span><span>~12 min</span></div>
-              <h3>Reading the graph: BloodHound to BloodyAD attack paths</h3>
-              <p class="excerpt">Finding the path is half the job. Turning a BloodHound edge into an actual privilege escalation with BloodyAD is where the real learning lives.</p>
-              <div class="tags"><span class="tag">active-directory</span><span class="tag">bloodhound</span><span class="tag">bloodyad</span></div>
-            </div>
-            <span class="toggle" aria-hidden="true">+</span>
-          </button>
-          <div class="detail"><div class="detail-inner">
-            <p>BloodHound shows you the map. It won't drive the car. Early on I'd find a beautiful shortest path to Domain Admin, screenshot it, and then stall — because I didn't know how to <em>walk</em> the edge in front of me.</p>
-            <p>The turning point was treating each edge type as a small, learnable recipe. <span style="font-family:var(--f-mono);font-size:14px;color:var(--signal)">ForceChangePassword</span>, <span style="font-family:var(--f-mono);font-size:14px;color:var(--signal)">GenericAll</span>, <span style="font-family:var(--f-mono);font-size:14px;color:var(--signal)">AllowedToDelegate</span> — each maps to a concrete BloodyAD command.</p>
-            <h4>Walking a ForceChangePassword edge</h4>
-            <div class="code"><pre><span class="c-cmt"># you control an object that can reset a target's password</span>
-<span class="c-prompt">$</span> bloodyAD --host DC01.corp.local -d corp.local \
-      -u operator -p 'Passw0rd!' \
-      set password TARGET_USER 'NewPass123!'
-<span class="c-out">[+] Password changed successfully</span>
-
-<span class="c-cmt"># then authenticate as the target and continue the chain</span>
-<span class="c-prompt">$</span> nxc smb DC01 -u TARGET_USER -p 'NewPass123!'</pre></div>
-            <p>The habit that stuck: for every edge in a path, write the one command that walks it in my own notes <em>before</em> touching the box. By the time I'm on target, the chain is already scripted in my head.</p>
-          </div></div>
-        </article>
-
-        <!-- ENTRY 4 -->
-        <article class="entry" data-tags="active-directory reflections" aria-expanded="false">
-          <button class="head" aria-expanded="false">
-            <div>
-              <div class="meta"><span>2026.07.22</span><span class="stat">lab-log</span><span>~8 min</span></div>
-              <h3>Cross-forest and the day the lab humbled me</h3>
-              <p class="excerpt">Multi-domain AD was manageable. Then a trust boundary appeared and my whole mental model needed a rebuild. Notes from getting stuck — and unstuck.</p>
-              <div class="tags"><span class="tag">active-directory</span><span class="tag">kerberos</span><span class="tag">reflections</span></div>
-            </div>
-            <span class="toggle" aria-hidden="true">+</span>
-          </button>
-          <div class="detail"><div class="detail-inner">
-            <p>I'd gotten comfortable inside a single forest. DCSync here, Kerberoast there, Golden Ticket to lock in access. Then a pro lab threw a forest trust at me and I spent an embarrassing number of hours confused about why my tickets weren't working across the boundary.</p>
-            <p>The unlock was accepting that a trust is a directional relationship, not a door that swings both ways. Once I mapped which direction the trust flowed and what SID history could carry across it, the cross-forest chain stopped being magic and started being mechanical.</p>
-            <div class="callout"><p><span class="lbl">stuck-then-unstuck</span>Getting stuck for hours and then having it click is the actual curriculum. The write-up is easy; the confusion beforehand is where the skill got built.</p></div>
-          </div></div>
-        </article>
-
-        <!-- ENTRY 5 -->
-        <article class="entry" data-tags="reflections" aria-expanded="false">
-          <button class="head" aria-expanded="false">
-            <div>
-              <div class="meta"><span>2026.10.24</span><span class="stat">milestone</span><span>~3 min</span></div>
-              <h3>Passed the HTB CPTS</h3>
-              <p class="excerpt">Months of labs, notes, and late nights paid off. I passed the Hack The Box Certified Penetration Testing Specialist exam on my first attempt.</p>
-              <div class="tags"><span class="tag">reflections</span><span class="tag">certs</span><span class="tag">cpts</span></div>
-            </div>
-            <span class="toggle" aria-hidden="true">+</span>
-          </button>
-          <div class="detail"><div class="detail-inner">
-            <p>It's official: I passed the Hack The Box CPTS (Certified Penetration Testing Specialist) exam on my first attempt.</p>
-            <p>The exam isn't a timed sprint. It's a multi-day engagement against a full network, followed by a professional, commercial-grade report. Everything this log has covered showed up in some form: enumeration discipline, pivoting, Active Directory attack paths, and the patience to stay stuck long enough to get unstuck. The report was its own challenge. Getting a shell is one thing; writing it up so a client knows exactly what to fix is another, and that's where my vulnerability management background paid off.</p>
-            <p>I wrote up my full exam review on Medium: <a href="https://medium.com/@claycorey919/htb-certified-penetration-testing-specialist-cpts-review-242c0c4524d9" target="_blank" rel="noopener" style="color:var(--signal)">HTB Certified Penetration Testing Specialist (CPTS) Review &rsaquo;</a></p>
-            <div class="callout"><p><span class="lbl">milestone</span>The loop I set out to close is closing: from tracking findings on the blue side to finding them, exploiting them, and reporting them myself.</p></div>
-          </div></div>
-        </article>
-
         <!-- ENTRY 6 -->
         <article class="entry" data-tags="reflections" aria-expanded="false">
           <button class="head" aria-expanded="false">
             <div>
-              <div class="meta"><span>2026.12.04</span><span class="stat">reflection</span><span>~2 min</span></div>
-              <h3>Next up: starting the CRTO</h3>
-              <p class="excerpt">Grabbed the CRTO course on Black Friday. CPTS is done, so the next cert journey starts now.</p>
-              <div class="tags"><span class="tag">reflections</span><span class="tag">certs</span><span class="tag">red-team</span></div>
+              <div class="meta"><span>2026.02.14</span><span class="stat">reflection</span><span>~6 min</span></div>
+              <h3>Why I'm walking away from the blue team (sort of)</h3>
+              <p class="excerpt">Six years of chasing vulnerabilities taught me exactly what I wanted to do next: cause them, on purpose, with permission. Here's the honest reason I'm crossing over.</p>
+              <div class="tags"><span class="tag">reflections</span><span class="tag">career</span></div>
             </div>
             <span class="toggle" aria-hidden="true">+</span>
           </button>
           <div class="detail"><div class="detail-inner">
-            <p>I just picked up the CRTO (Certified Red Team Operator) course during the Black Friday sale. With the PJPT and CPTS behind me, this is the start of my next cert journey.</p>
-            <p>CPTS taught me how to find and exploit weaknesses across a network. CRTO is the next step: operating like a red team, with a C2 framework, and thinking about how my activity looks to the defenders on the other side.</p>
-            <div class="callout"><p><span class="lbl">new-objective</span>Same rule as before: log the struggles here as they happen, not just the wins.</p></div>
+            <p>Vulnerability management is a strange job. You spend all day looking at the ways things break, but you never actually get to break them. After a while, staring at a CVSS score stops answering the only question I really cared about: <em>could I actually pull this off?</em></p>
+            <p>The crossover wasn't a clean break. I still think like a defender — that's the advantage. I know what a remediation ticket looks like on the other end, which means I know what findings actually get fixed versus what gets risk-accepted and forgotten. That perspective is the thing I'm bringing with me into offense.</p>
+            <div class="callout"><p><span class="lbl">note-to-self</span>The goal was never "become a hacker." It was to close the loop — to understand the full lifecycle of a weakness from discovery to exploitation to fix.</p></div>
           </div></div>
         </article>
 
