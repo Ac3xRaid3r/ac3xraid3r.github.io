@@ -51,9 +51,9 @@
     line-height:1.05;margin:0 0 14px;color:var(--fg)}
   .cs-hero p{max-width:64ch;color:var(--fg-dim);font-size:18px;margin:0}
 
-  .sec-nav{position:sticky;top:64px;z-index:40;background:rgba(23,25,31,.98);
+  .sec-nav{position:relative;z-index:1;margin-bottom:22px;background:rgba(23,25,31,.98);
     border-bottom:1px solid var(--line-soft);padding:11px 0}
-  .sec-nav .inner{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;max-width:900px;margin:0 auto;padding:0 24px}
+  .sec-nav .inner{display:flex;flex-wrap:wrap;gap:7px;scrollbar-width:none;max-width:900px;margin:0 auto;padding:0 24px}
   .sec-nav .inner::-webkit-scrollbar{display:none}
   .sec-nav a{font-family:var(--f-mono);font-size:11.5px;color:var(--muted);white-space:nowrap;
     padding:5px 11px;border:1px solid var(--line);border-radius:20px;transition:.16s;flex:none}
@@ -63,7 +63,7 @@
 
   main{padding:12px 0 40px}
   main h2{font-family:var(--f-display);font-weight:600;font-size:clamp(23px,3.2vw,30px);letter-spacing:-.01em;
-    color:var(--fg);margin:56px 0 8px;padding-top:20px;border-top:1px solid var(--line-soft);scroll-margin-top:130px}
+    color:var(--fg);margin:56px 0 8px;padding-top:20px;border-top:1px solid var(--line-soft);scroll-margin-top:84px}
   main h2:first-of-type{border-top:0;margin-top:20px}
   main h3{font-family:var(--f-display);font-weight:500;font-size:19px;color:var(--fg);margin:30px 0 10px}
   main h4{font-family:var(--f-mono);font-size:14px;color:var(--signal);margin:22px 0 8px;letter-spacing:.01em}
